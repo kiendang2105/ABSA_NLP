@@ -49,7 +49,7 @@ Sử dụng độ đo **Macro F1-Score** để đánh giá độ chính xác tr�
 
 **Bước 1: Clone Repository**
 ```bash
-git clone https://github.com/nhg011244/ABSA_NLP.git
+git clone https://github.com/kiendang2105/ABSA_NLP.git
 cd ABSA_NLP
 ```
 
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 
 Bước 3: Tải trọng số mô hình (Model Weights)
 Vì giới hạn dung lượng của GitHub, các file trọng số được lưu trữ trên Google Drive. Bạn hãy tải 2 file dưới đây và đặt vào thư mục saved_models/:
-[https://drive.google.com/drive/folders/1zxl-MKKh1Vs0KYhcuxCf2UDMmVHJ9xZ7?usp=sharing]
+[https://drive.google.com/drive/folders/1UVQMVxMB7K5CgGQSwFbxYbxcNB7ddq9J?usp=drive_link]
 
 Bước 4: Chạy giao diện Web Demo
 Đảm bảo bạn đã có file trọng số phobert_absa_weights.pth nằm trong thư mục saved_models/. Sau đó chạy lệnh:
